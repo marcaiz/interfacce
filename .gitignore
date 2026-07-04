@@ -1,0 +1,16 @@
+# WESAD source files are too large for normal GitHub pushes.
+# Converted .mat files are intentionally allowed so MATLAB can run from the repo.
+S*/S*.pkl
+S*/S*_respiban.txt
+S*/S*_E4_Data.zip
+
+# Generated outputs
+output/
+*.fig
+*.asv
+
+# Local/runtime files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
